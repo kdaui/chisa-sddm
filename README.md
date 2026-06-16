@@ -1,16 +1,21 @@
 # Chisa-SilentSDDM
 
-A Chisa (Wuthering Waves) themed configuration for [SilentSDDM](https://github.com/uiriansan/SilentSDDM) -- a highly customizable SDDM login manager theme.
+A Chisa (Wuthering Waves) themed configuration for [SilentSDDM](https://github.com/uiriansan/SilentSDDM) - a highly customizable SDDM login manager theme.
+
+Blur with clock:
+![Blur Preview](blur.png)
+
+Password prompt:
+![Password preview](Password-part.png)
 
 ## Color Palette
 
-| Element | Color | Description |
-|---------|-------|-------------|
-| Highlight | `#D43A4A` | Crimson red |
-| Accent | `#503A3F` | Mauve-brown |
-| Background | `#202533` | Deep navy |
-| Text | `#E8D5CC` | Warm cream |
-| Error | `#CC1B2B` | Crimson |
+| Element | Color |
+|---------|-------|
+| Highlight | `#D43A4A` (crimson red) |
+| Accent | `#503A3F` (mauve-brown) |
+| Text | `#E8D5CC` (warm cream) |
+| Background | `#202533` (deep navy) |
 
 ## Prerequisites
 
@@ -84,15 +89,11 @@ You can edit `chisa.conf` to customize:
 - **Login position**: Change `position = "left"` to `"left"`, `"center"`, or `"right"`
 - **Clock position**: Change `position = "center-left"` (options: `top-left`, `top-center`, `top-right`, `center-left`, `center`, `center-right`, `bottom-left`, `bottom-center`, `bottom-right`)
 - **Blur intensity**: Change `blur = 32` (0 = no blur, higher = more blur)
-- **Colors**: All colors are defined as hex values (e.g., `#E8853D`)
+- **Colors**: All colors are defined as hex values (e.g., `#D43A4A`)
 
 For full customization options, see the [SilentSDDM Wiki](https://github.com/uiriansan/SilentSDDM/wiki).
 
 ## Credits
 
-- **SilentSDDM**: [uiriansan/SilentSDDM](https://github.com/uiriansan/SilentSDDM) -- The customizable SDDM theme framework this configuration is made with.
+- **SilentSDDM**: [uiriansan/SilentSDDM](https://github.com/uiriansan/SilentSDDM) - The customizable SDDM theme framework this configuration is made with.
 - **Chisa**: Character from Wuthering Waves by Kuro Games.
-
-## About
-
-A Chisa (Wuthering Waves) themed SDDM login screen configuration for SilentSDDM.
